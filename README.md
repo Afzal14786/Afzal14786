@@ -69,7 +69,7 @@ A social blogging platform supporting posts, long-form articles, social interact
 [Visit The Landing Page →](https://writespace-app.netlify.app/)  
 
 > [!IMPORTANT]
-> _repository is private_
+> _repository is private, please checkout the above mention links for more information about the project_
 
 <br/>
 
