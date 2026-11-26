@@ -68,6 +68,7 @@ A social blogging platform supporting posts, long-form articles, social interact
 [Explore The Document →](https://writespace.gitbook.io/writespace-docs)  
 [Visit The Landing Page →](https://writespace-app.netlify.app/)  
 
+> [!IMPORTANT]
 > _repository is private_
 
 <br/>
