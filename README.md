@@ -65,11 +65,10 @@ A social blogging platform supporting posts, long-form articles, social interact
 ![Redis](https://img.shields.io/badge/Redis-181717?style=flat-square&logo=redis)
 ![BullMQ](https://img.shields.io/badge/BullMQ-181717?style=flat-square)
 
-[Explore The Document →](https://writespace.gitbook.io/writespace-docs)  
-[Visit The Landing Page →](https://writespace-app.netlify.app/)  
-
-> [!IMPORTANT]
-> _repository is private, please checkout the above mention links for more information about the project_
+> [!note] 
+> [Explore The Document →](https://writespace.gitbook.io/writespace-docs)  
+> [Visit The Landing Page →](https://writespace-app.netlify.app/)  
+> [Repository →](https://github.com/afzal14786/writespace)
 
 <br/>
 
